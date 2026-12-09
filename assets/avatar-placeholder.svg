@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Aziz Avatar Placeholder">
+  <defs>
+    <linearGradient id="avBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1324"/>
+      <stop offset="100%" stop-color="#13223b"/>
+    </linearGradient>
+    <linearGradient id="avAcc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect width="240" height="240" rx="120" fill="url(#avBg)"/>
+  <circle cx="120" cy="120" r="114" fill="none" stroke="url(#avAcc)" stroke-width="4"/>
+  <circle cx="120" cy="120" r="98" fill="none" stroke="#1e293b" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <path d="M 88 144 L 120 72 L 152 144 M 101 120 L 139 120" fill="none" stroke="url(#avAcc)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="120" y="176" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#7dd3fc" letter-spacing="3">AZIZ·512</text>
+  <text x="120" y="198" text-anchor="middle" class="mono" font-size="9.5" fill="#64748b">REPLACE WITH PHOTO</text>
+</svg>

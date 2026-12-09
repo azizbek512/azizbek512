@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" width="1200" height="110" role="img" aria-label="Footer wave">
+  <defs>
+    <linearGradient id="fGradD" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.32"/>
+    </linearGradient>
+    <linearGradient id="fGradD2" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.16"/>
+    </linearGradient>
+    <clipPath id="fClipD">
+      <rect x="0" y="0" width="1200" height="110" rx="16"/>
+    </clipPath>
+    <style>
+      @keyframes waveA {
+        0%, 100% { transform: translateX(0px); }
+        50% { transform: translateX(-35px); }
+      }
+      @keyframes waveB {
+        0%, 100% { transform: translateX(-25px); }
+        50% { transform: translateX(15px); }
+      }
+      .w1 { animation: waveA 8s ease-in-out infinite; }
+      .w2 { animation: waveB 11s ease-in-out infinite; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <g clip-path="url(#fClipD)">
+    <rect width="1200" height="110" fill="#0b1120"/>
+    <path class="w2" d="M -60 58 Q 200 20, 460 58 T 980 58 T 1320 58 L 1320 120 L -60 120 Z" fill="url(#fGradD2)"/>
+    <path class="w1" d="M -60 70 Q 240 34, 540 70 T 1140 70 T 1340 70 L 1340 120 L -60 120 Z" fill="url(#fGradD)"/>
+    <text x="600" y="88" text-anchor="middle" class="mono" font-size="12.5" fill="#cbd5e1" letter-spacing="1.2">
+      ENGINEERED FROM FIRST PRINCIPLES  ·  @AZIZBEK512
+    </text>
+  </g>
+  <rect x="1" y="1" width="1198" height="108" rx="16" fill="none" stroke="#1e293b" stroke-width="1"/>
+</svg>

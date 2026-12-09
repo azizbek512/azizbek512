@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 245" width="960" height="245" role="img" aria-label="GitHub Analytics for @azizbek512">
+  <defs>
+    <linearGradient id="st_light_bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+    <linearGradient id="st_light_acc" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="50%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <clipPath id="st_light_barClip">
+      <rect x="0" y="0" width="412" height="12" rx="6"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="958" height="243" rx="16" fill="url(#st_light_bg)" stroke="#d0d7de" stroke-width="1.3"/>
+  <rect x="1" y="1" width="958" height="3.5" rx="2" fill="url(#st_light_acc)"/>
+
+  <!-- Header -->
+  <text x="28" y="34" class="mono" font-size="11.5" font-weight="700" fill="#0284c7" letter-spacing="1">LIVE GITHUB ANALYTICS · @AZIZBEK512</text>
+  <text x="932" y="34" text-anchor="end" class="mono" font-size="10.5" fill="#64748b">SYNCED 2026-12-09 16:28 UTC</text>
+  <line x1="28" y1="48" x2="932" y2="48" stroke="#d0d7de" stroke-width="1"/>
+
+  <!-- Left Panel: KPIs -->
+  <g transform="translate(28, 66)">
+    <g transform="translate(0, 0)"><rect x="0" y="0" width="196" height="58" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/><rect x="0" y="12" width="3.5" height="34" rx="1.75" fill="#0284c7"/><text x="16" y="23" class="mono" font-size="10" font-weight="600" fill="#64748b" letter-spacing="0.8">REPOSITORIES</text><text x="16" y="46" class="sans" font-size="20" font-weight="800" fill="#0f172a">12</text></g><g transform="translate(208, 0)"><rect x="0" y="0" width="196" height="58" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/><rect x="0" y="12" width="3.5" height="34" rx="1.75" fill="#4f46e5"/><text x="16" y="23" class="mono" font-size="10" font-weight="600" fill="#64748b" letter-spacing="0.8">CODE VOLUME</text><text x="16" y="46" class="sans" font-size="20" font-weight="800" fill="#0f172a">963.5 KB</text></g><g transform="translate(0, 68)"><rect x="0" y="0" width="196" height="58" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/><rect x="0" y="12" width="3.5" height="34" rx="1.75" fill="#059669"/><text x="16" y="23" class="mono" font-size="10" font-weight="600" fill="#64748b" letter-spacing="0.8">STARS / FORKS</text><text x="16" y="46" class="sans" font-size="20" font-weight="800" fill="#0f172a">0 / 0</text></g><g transform="translate(208, 68)"><rect x="0" y="0" width="196" height="58" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/><rect x="0" y="12" width="3.5" height="34" rx="1.75" fill="#0284c7"/><text x="16" y="23" class="mono" font-size="10" font-weight="600" fill="#64748b" letter-spacing="0.8">ACTIVE SINCE</text><text x="16" y="46" class="sans" font-size="20" font-weight="800" fill="#0f172a">2024</text></g>
+  </g>
+
+  <!-- Vertical Divider -->
+  <line x1="472" y1="66" x2="472" y2="214" stroke="#d0d7de" stroke-width="1"/>
+
+  <!-- Right Panel: Top Languages -->
+  <g transform="translate(504, 66)">
+    <text x="0" y="14" class="mono" font-size="11" font-weight="700" fill="#475569" letter-spacing="0.9">TOP LANGUAGES (BY CODE BYTES)</text>
+    <g transform="translate(0, 28)" clip-path="url(#st_light_barClip)">
+      <rect x="0" y="0" width="412" height="12" fill="#f1f5f9"/>
+      <rect x="0.0" y="0" width="265.7" height="12" fill="#818cf8"/><rect x="265.7" y="0" width="82.0" height="12" fill="#38bdf8"/><rect x="347.7" y="0" width="58.5" height="12" fill="#f97316"/><rect x="406.2" y="0" width="4.0" height="12" fill="#a855f7"/><rect x="410.2" y="0" width="4.0" height="12" fill="#facc15"/>
+    </g>
+    <g transform="translate(0, 58)">
+      <g transform="translate(0, 0)"><circle cx="6" cy="8" r="4.5" fill="#818cf8"/><text x="18" y="12" class="sans" font-size="12.5" font-weight="600" fill="#0f172a">Jupyter Notebook</text><text x="194" y="12" text-anchor="end" class="mono" font-size="12" fill="#475569">64.5%</text></g><g transform="translate(210, 0)"><circle cx="6" cy="8" r="4.5" fill="#38bdf8"/><text x="18" y="12" class="sans" font-size="12.5" font-weight="600" fill="#0f172a">Python</text><text x="194" y="12" text-anchor="end" class="mono" font-size="12" fill="#475569">19.9%</text></g><g transform="translate(0, 30)"><circle cx="6" cy="8" r="4.5" fill="#f97316"/><text x="18" y="12" class="sans" font-size="12.5" font-weight="600" fill="#0f172a">HTML</text><text x="194" y="12" text-anchor="end" class="mono" font-size="12" fill="#475569">14.2%</text></g><g transform="translate(210, 30)"><circle cx="6" cy="8" r="4.5" fill="#a855f7"/><text x="18" y="12" class="sans" font-size="12.5" font-weight="600" fill="#0f172a">CSS</text><text x="194" y="12" text-anchor="end" class="mono" font-size="12" fill="#475569">0.8%</text></g><g transform="translate(0, 60)"><circle cx="6" cy="8" r="4.5" fill="#facc15"/><text x="18" y="12" class="sans" font-size="12.5" font-weight="600" fill="#0f172a">JavaScript</text><text x="194" y="12" text-anchor="end" class="mono" font-size="12" fill="#475569">0.6%</text></g>
+    </g>
+  </g>
+
+  <!-- Footer Note -->
+  <text x="28" y="231" class="mono" font-size="9.5" fill="#64748b">Self-hosted zero-downtime generator (scripts/generate_stats.py · GitHub Actions)</text>
+</svg>

@@ -1,0 +1,28 @@
+name: Sync Blog Posts (RSS Ready)
+
+# Uncomment the schedule below after replacing feed_list with your real RSS URL
+on:
+  # schedule:
+  #   - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme-with-blog:
+    name: Update README with latest blog posts
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Pull latest blog posts from RSS
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          # Replace with your real RSS feed(s), e.g.:
+          # https://medium.com/feed/@yourhandle,https://dev.to/feed/yourhandle
+          feed_list: "https://example.com/feed.xml"
+          max_post_count: 5
+          readme_path: "./README.md"
+          commit_message: "chore(blog): sync latest blog posts"

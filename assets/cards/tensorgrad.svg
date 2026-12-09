@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 210" width="560" height="210" role="img" aria-label="tensorgrad project preview">
+  <defs>
+    <linearGradient id="tgBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#111b33"/>
+    </linearGradient>
+    <linearGradient id="tgAcc" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      @keyframes flow { from { stroke-dashoffset: 24; } to { stroke-dashoffset: 0; } }
+      .edge { stroke-dasharray: 6 6; animation: flow 2.4s linear infinite; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="558" height="208" rx="14" fill="url(#tgBg)" stroke="#1e3a5f" stroke-width="1.4"/>
+  <rect x="1" y="1" width="558" height="3.5" rx="2" fill="url(#tgAcc)"/>
+
+  <!-- Category & Status -->
+  <rect x="20" y="18" width="138" height="22" rx="6" fill="#0f253d" stroke="#38bdf8" stroke-opacity="0.4"/>
+  <text x="89" y="33" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#7dd3fc">AI · AUTOGRAD</text>
+  <text x="540" y="33" text-anchor="end" class="mono" font-size="10" fill="#64748b">PREVIEW PLACEHOLDER</text>
+
+  <!-- Mini Computation Graph Graphic -->
+  <g transform="translate(330, 56)">
+    <rect x="0" y="0" width="208" height="106" rx="10" fill="#070c18" stroke="#1e293b"/>
+    <line class="edge" x1="36" y1="24" x2="96" y2="45" stroke="#38bdf8" stroke-width="1.6"/>
+    <line class="edge" x1="36" y1="66" x2="96" y2="45" stroke="#818cf8" stroke-width="1.6"/>
+    <line class="edge" x1="96" y1="45" x2="164" y2="45" stroke="#34d399" stroke-width="1.8"/>
+    <circle cx="36" cy="24" r="12" fill="#0f253d" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="36" y="28" text-anchor="middle" class="mono" font-size="10" fill="#e0f2fe">x</text>
+    <circle cx="36" cy="66" r="12" fill="#1b1c40" stroke="#818cf8" stroke-width="1.5"/>
+    <text x="36" y="70" text-anchor="middle" class="mono" font-size="10" fill="#e0e7ff">W</text>
+    <circle cx="96" cy="45" r="14" fill="#13203b" stroke="#38bdf8" stroke-width="1.6"/>
+    <text x="96" y="49" text-anchor="middle" class="mono" font-size="10.5" fill="#7dd3fc">@</text>
+    <circle cx="164" cy="45" r="15" fill="#0d2922" stroke="#34d399" stroke-width="1.6"/>
+    <text x="164" y="49" text-anchor="middle" class="mono" font-size="10" fill="#6ee7b7">∇L</text>
+    <text x="104" y="96" text-anchor="middle" class="mono" font-size="9" fill="#64748b">reverse-mode VJP · float64</text>
+  </g>
+
+  <!-- Title & Description -->
+  <text x="20" y="74" class="sans" font-size="22" font-weight="800" fill="#f8fafc">tensorgrad</text>
+  <text x="20" y="100" class="sans" font-size="13" fill="#94a3b8">Pure-NumPy Reverse-Mode Tensor</text>
+  <text x="20" y="119" class="sans" font-size="13" fill="#94a3b8">Autograd &amp; Deep Learning Engine</text>
+  <text x="20" y="138" class="sans" font-size="13" fill="#94a3b8">with analytical VJP gradcheck.</text>
+
+  <!-- Tech Pills -->
+  <g transform="translate(20, 166)">
+    <rect x="0" y="0" width="66" height="24" rx="6" fill="#162238"/>
+    <text x="33" y="16" text-anchor="middle" class="mono" font-size="10.5" fill="#cbd5e1">Python</text>
+    <rect x="74" y="0" width="66" height="24" rx="6" fill="#162238"/>
+    <text x="107" y="16" text-anchor="middle" class="mono" font-size="10.5" fill="#7dd3fc">NumPy</text>
+    <rect x="148" y="0" width="84" height="24" rx="6" fill="#162238"/>
+    <text x="190" y="16" text-anchor="middle" class="mono" font-size="10.5" fill="#c7d2fe">Autograd</text>
+  </g>
+</svg>
