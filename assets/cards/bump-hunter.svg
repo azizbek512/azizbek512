@@ -18,7 +18,7 @@
 
   <rect x="20" y="18" width="160" height="22" rx="6" fill="#291f10" stroke="#f59e0b" stroke-opacity="0.45"/>
   <text x="100" y="33" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#fcd34d">STATISTICAL · SCI-ML</text>
-  <text x="540" y="33" text-anchor="end" class="mono" font-size="10" fill="#64748b">PREVIEW PLACEHOLDER</text>
+  <text x="540" y="33" text-anchor="end" class="mono" font-size="10" fill="#64748b">NUMPY · SCIPY</text>
 
   <!-- Mini Invariant Mass Bump Curve -->
   <g transform="translate(330, 56)">

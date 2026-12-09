@@ -21,7 +21,7 @@
   <!-- Category & Status -->
   <rect x="20" y="18" width="138" height="22" rx="6" fill="#0f253d" stroke="#38bdf8" stroke-opacity="0.4"/>
   <text x="89" y="33" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#7dd3fc">AI · AUTOGRAD</text>
-  <text x="540" y="33" text-anchor="end" class="mono" font-size="10" fill="#64748b">PREVIEW PLACEHOLDER</text>
+  <text x="540" y="33" text-anchor="end" class="mono" font-size="10" fill="#64748b">PURE NUMPY · FLOAT64</text>
 
   <!-- Mini Computation Graph Graphic -->
   <g transform="translate(330, 56)">
